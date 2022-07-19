@@ -7,7 +7,7 @@ Una agenda permite tener acceso de manera centralizada a toda la cartera de cont
 # Solución
 
 ## ¿En qué consiste la aplicación?
-La aplicación consiste en una digitalización del cuaderno que sirve de agenda para almacenar los contactos. Provee de un medio eficaz y rápido para acceder y/o filtrar la gran cantidad de datos que posee una persona. La aplicación evita tener que andar con una libreta a todas partes para tener y espacio físico de almacenamiento.
+La aplicación consiste en una digitalización del cuaderno que sirve de agenda para almacenar los contactos. Provee de un medio eficaz y rápido para acceder y/o filtrar la gran cantidad de teléfonos que posee una persona. La aplicación evita tener que andar con una libreta a todas partes y reduce al mínimo el espacio físico de almacenamiento: ya no se le acabarán las páginas a la agenda.
 
 ## Componentes
 1. **Agregar contactos**: Permite registrar los contactos dentro del sistema.
