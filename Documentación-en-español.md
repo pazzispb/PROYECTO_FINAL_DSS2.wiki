@@ -11,10 +11,10 @@ La aplicación consiste en una digitalización del cuaderno que sirve de agenda 
 
 ## Componentes
 1. **Agregar contactos**: Permite registrar los contactos dentro del sistema.
-2. **Visualizar contactos**: Permite visualizar todos los contactos que se encuentran almacenados dentro del sistema. De igual forma, ofrece la facilidad de filtrar entre dichos contactos tomando como parámetros el nombres, apellido y distintos números telefónicos que le pertenecen.
-3. **Información contacto**: Una vez seleccionado un contacto del formulario de Visualizar contactos, este formulario muestra un detalle de la información que posee almacenada este. De igual forma, permitirá actualizar estos datos y/o borrarlo.
-4. **Administración de categorias**: Permite crear, modificar, visualizar y/o borrar cada una de las categorias que pueden asociadas a un contacto.
-5. **Exportar e importar**: Permite exportar contactos en un archivo, así como también, extraerlos del mismo cuando se desee importar.
+2. **Visualizar contactos**: Permite visualizar todos los contactos que se encuentran almacenados dentro del sistema. De igual forma, ofrece la facilidad de filtrar entre dichos contactos tomando como parámetros el nombre, apellido y distintos números telefónicos que le pertenecen.
+3. **Información contacto**: Una vez seleccionado un contacto del formulario de Visualizar contactos, este formulario muestra un detalle de la información que este posee. De igual forma, permitirá actualizar estos datos y/o borrarlos.
+4. **Administración de categorias**: Permite crear, modificar, visualizar y/o borrar cada una de las categorias que pueden estar asociadas a un contacto.
+5. **Exportar e importar**: Permite exportar contactos en un archivo, así como también, extraerlos de otro cuando se desee importar.
 
 # Tecnologías implementadas
 ## Almacenamiento
